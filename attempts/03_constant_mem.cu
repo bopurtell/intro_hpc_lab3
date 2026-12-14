@@ -10,6 +10,7 @@
 #include "coulomb.h"
 #include "problem.h"
 
+// problem sizes and device buffers kept between calls
 static EpmProblem s_p;
 static float *s_atoms = nullptr, *s_out = nullptr;
 
@@ -20,6 +21,7 @@ constexpr int CHUNK = 65536 / sizeof(float4);   // 4096 atoms
 
 __constant__ float4 c_atoms[CHUNK];
 
+// each thread sums every atom's contribution at its grid point(s)
 __global__ void potential_student(int n, float* __restrict__ out,
                                   int H, int W, float h, float z0, int accumulate) {
   const int i0 = blockIdx.x * (BX * CX) + threadIdx.x;
@@ -48,15 +50,18 @@ __global__ void potential_student(int n, float* __restrict__ out,
     }
   }
 }
+// copy atoms to the gpu and allocate the output (untimed)
 void epm_student_setup(const EpmProblem& p) {
   s_p = p;
   CHECK(cudaMalloc((void**)&s_atoms, (size_t)p.na * 4 * sizeof(float)));
   CHECK(cudaMemcpy(s_atoms, p.atoms, (size_t)p.na * 4 * sizeof(float), cudaMemcpyHostToDevice));
   CHECK(cudaMalloc((void**)&s_out, (size_t)p.H * p.W * sizeof(float)));
 }
+// one full map per call, this is the timed part
 void epm_student_compute() {
   const dim3 block(BX, BY);
   const dim3 grid((s_p.W + BX * CX - 1) / (BX * CX), (s_p.H + BY - 1) / BY);
+  // walk the atoms one constant-memory chunk at a time
   for (int base = 0; base < s_p.na; base += CHUNK) {
     const int n = s_p.na - base < CHUNK ? s_p.na - base : CHUNK;
     // same stream, so each copy waits for the previous chunk's kernel
@@ -66,9 +71,11 @@ void epm_student_compute() {
     CHECK(cudaGetLastError());
   }
 }
+// copy the map back to the host (untimed)
 void epm_student_fetch(float* potential) {
   CHECK(cudaMemcpy(potential, s_out, (size_t)s_p.H * s_p.W * sizeof(float), cudaMemcpyDeviceToHost));
 }
+// free gpu memory
 void epm_student_teardown() {
   CHECK(cudaFree(s_atoms));
   CHECK(cudaFree(s_out));

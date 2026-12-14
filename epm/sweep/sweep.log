@@ -1,0 +1,224 @@
+== Sweep environment
+Mon Dec 14 08:36:10 AM EST 2026
+c1105a-s6.ufhpc
+NVIDIA L4, 580.178.04, 2040 MHz
+Build cuda_13.0.r13.0/compiler.36424714_0
+iters=20 repeats=5 bench=(2045 2047 4000 7)
+
+== bx16_by8_cx1 (128 threads/block, 16 columns/block)
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+RESULT PASS
+run 1: [student] iters=20 total_ms=451.015 per_iter_ms=22.5508 repeat_rel_l2=0.000e+00
+run 2: [student] iters=20 total_ms=449.175 per_iter_ms=22.4587 repeat_rel_l2=0.000e+00
+run 3: [student] iters=20 total_ms=446.453 per_iter_ms=22.3226 repeat_rel_l2=0.000e+00
+run 4: [student] iters=20 total_ms=442.985 per_iter_ms=22.1492 repeat_rel_l2=0.000e+00
+run 5: [student] iters=20 total_ms=446.634 per_iter_ms=22.3317 repeat_rel_l2=0.000e+00
+
+== bx16_by8_cx2 (128 threads/block, 32 columns/block)
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+RESULT PASS
+run 1: [student] iters=20 total_ms=339.473 per_iter_ms=16.9737 repeat_rel_l2=0.000e+00
+run 2: [student] iters=20 total_ms=342.932 per_iter_ms=17.1466 repeat_rel_l2=0.000e+00
+run 3: [student] iters=20 total_ms=336.766 per_iter_ms=16.8383 repeat_rel_l2=0.000e+00
+run 4: [student] iters=20 total_ms=340.506 per_iter_ms=17.0253 repeat_rel_l2=0.000e+00
+run 5: [student] iters=20 total_ms=343.219 per_iter_ms=17.1610 repeat_rel_l2=0.000e+00
+
+== bx16_by8_cx4 (128 threads/block, 64 columns/block)
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+RESULT PASS
+run 1: [student] iters=20 total_ms=297.440 per_iter_ms=14.8720 repeat_rel_l2=0.000e+00
+run 2: [student] iters=20 total_ms=293.387 per_iter_ms=14.6693 repeat_rel_l2=0.000e+00
+run 3: [student] iters=20 total_ms=293.313 per_iter_ms=14.6656 repeat_rel_l2=0.000e+00
+run 4: [student] iters=20 total_ms=297.553 per_iter_ms=14.8777 repeat_rel_l2=0.000e+00
+run 5: [student] iters=20 total_ms=300.071 per_iter_ms=15.0035 repeat_rel_l2=0.000e+00
+
+== bx16_by8_cx8 (128 threads/block, 128 columns/block)
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+RESULT PASS
+run 1: [student] iters=20 total_ms=270.813 per_iter_ms=13.5406 repeat_rel_l2=0.000e+00
+run 2: [student] iters=20 total_ms=272.474 per_iter_ms=13.6237 repeat_rel_l2=0.000e+00
+run 3: [student] iters=20 total_ms=270.472 per_iter_ms=13.5236 repeat_rel_l2=0.000e+00
+run 4: [student] iters=20 total_ms=272.259 per_iter_ms=13.6130 repeat_rel_l2=0.000e+00
+run 5: [student] iters=20 total_ms=266.342 per_iter_ms=13.3171 repeat_rel_l2=0.000e+00
+
+== bx16_by8_cx16 (128 threads/block, 256 columns/block)
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+RESULT PASS
+run 1: [student] iters=20 total_ms=257.597 per_iter_ms=12.8799 repeat_rel_l2=0.000e+00
+run 2: [student] iters=20 total_ms=257.307 per_iter_ms=12.8654 repeat_rel_l2=0.000e+00
+run 3: [student] iters=20 total_ms=260.011 per_iter_ms=13.0006 repeat_rel_l2=0.000e+00
+run 4: [student] iters=20 total_ms=255.492 per_iter_ms=12.7746 repeat_rel_l2=0.000e+00
+run 5: [student] iters=20 total_ms=262.326 per_iter_ms=13.1163 repeat_rel_l2=0.000e+00
+
+== bx16_by8_cx32 (128 threads/block, 512 columns/block)
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+RESULT PASS
+run 1: [student] iters=20 total_ms=262.411 per_iter_ms=13.1206 repeat_rel_l2=0.000e+00
+run 2: [student] iters=20 total_ms=264.445 per_iter_ms=13.2223 repeat_rel_l2=0.000e+00
+run 3: [student] iters=20 total_ms=260.594 per_iter_ms=13.0297 repeat_rel_l2=0.000e+00
+run 4: [student] iters=20 total_ms=266.778 per_iter_ms=13.3389 repeat_rel_l2=0.000e+00
+run 5: [student] iters=20 total_ms=261.462 per_iter_ms=13.0731 repeat_rel_l2=0.000e+00
+
+== bx16_by16_cx1 (256 threads/block, 16 columns/block)
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+RESULT PASS
+run 1: [student] iters=20 total_ms=445.497 per_iter_ms=22.2749 repeat_rel_l2=0.000e+00
+run 2: [student] iters=20 total_ms=441.358 per_iter_ms=22.0679 repeat_rel_l2=0.000e+00
+run 3: [student] iters=20 total_ms=433.800 per_iter_ms=21.6900 repeat_rel_l2=0.000e+00
+run 4: [student] iters=20 total_ms=435.682 per_iter_ms=21.7841 repeat_rel_l2=0.000e+00
+run 5: [student] iters=20 total_ms=439.404 per_iter_ms=21.9702 repeat_rel_l2=0.000e+00
+
+== bx16_by16_cx2 (256 threads/block, 32 columns/block)
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+RESULT PASS
+run 1: [student] iters=20 total_ms=337.730 per_iter_ms=16.8865 repeat_rel_l2=0.000e+00
+run 2: [student] iters=20 total_ms=338.911 per_iter_ms=16.9455 repeat_rel_l2=0.000e+00
+run 3: [student] iters=20 total_ms=334.376 per_iter_ms=16.7188 repeat_rel_l2=0.000e+00
+run 4: [student] iters=20 total_ms=331.363 per_iter_ms=16.5682 repeat_rel_l2=0.000e+00
+run 5: [student] iters=20 total_ms=331.212 per_iter_ms=16.5606 repeat_rel_l2=0.000e+00
+
+== bx16_by16_cx4 (256 threads/block, 64 columns/block)
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+RESULT PASS
+run 1: [student] iters=20 total_ms=294.758 per_iter_ms=14.7379 repeat_rel_l2=0.000e+00
+run 2: [student] iters=20 total_ms=292.473 per_iter_ms=14.6237 repeat_rel_l2=0.000e+00
+run 3: [student] iters=20 total_ms=292.398 per_iter_ms=14.6199 repeat_rel_l2=0.000e+00
+run 4: [student] iters=20 total_ms=287.904 per_iter_ms=14.3952 repeat_rel_l2=0.000e+00
+run 5: [student] iters=20 total_ms=292.534 per_iter_ms=14.6267 repeat_rel_l2=0.000e+00
+
+== bx16_by16_cx8 (256 threads/block, 128 columns/block)
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+RESULT PASS
+run 1: [student] iters=20 total_ms=265.151 per_iter_ms=13.2576 repeat_rel_l2=0.000e+00
+run 2: [student] iters=20 total_ms=264.205 per_iter_ms=13.2103 repeat_rel_l2=0.000e+00
+run 3: [student] iters=20 total_ms=270.119 per_iter_ms=13.5060 repeat_rel_l2=0.000e+00
+run 4: [student] iters=20 total_ms=270.034 per_iter_ms=13.5017 repeat_rel_l2=0.000e+00
+run 5: [student] iters=20 total_ms=273.505 per_iter_ms=13.6753 repeat_rel_l2=0.000e+00
+
+== bx16_by16_cx16 (256 threads/block, 256 columns/block)
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+RESULT PASS
+run 1: [student] iters=20 total_ms=256.991 per_iter_ms=12.8495 repeat_rel_l2=0.000e+00
+run 2: [student] iters=20 total_ms=256.361 per_iter_ms=12.8180 repeat_rel_l2=0.000e+00
+run 3: [student] iters=20 total_ms=251.119 per_iter_ms=12.5559 repeat_rel_l2=0.000e+00
+run 4: [student] iters=20 total_ms=256.682 per_iter_ms=12.8341 repeat_rel_l2=0.000e+00
+run 5: [student] iters=20 total_ms=255.050 per_iter_ms=12.7525 repeat_rel_l2=0.000e+00
+
+== bx16_by16_cx32 (256 threads/block, 512 columns/block)
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+RESULT PASS
+run 1: [student] iters=20 total_ms=261.171 per_iter_ms=13.0585 repeat_rel_l2=0.000e+00
+run 2: [student] iters=20 total_ms=266.177 per_iter_ms=13.3089 repeat_rel_l2=0.000e+00
+run 3: [student] iters=20 total_ms=263.405 per_iter_ms=13.1703 repeat_rel_l2=0.000e+00
+run 4: [student] iters=20 total_ms=266.429 per_iter_ms=13.3214 repeat_rel_l2=0.000e+00
+run 5: [student] iters=20 total_ms=258.813 per_iter_ms=12.9407 repeat_rel_l2=0.000e+00
+
+== bx32_by8_cx1 (256 threads/block, 32 columns/block)
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+RESULT PASS
+run 1: [student] iters=20 total_ms=440.154 per_iter_ms=22.0077 repeat_rel_l2=0.000e+00
+run 2: [student] iters=20 total_ms=437.201 per_iter_ms=21.8601 repeat_rel_l2=0.000e+00
+run 3: [student] iters=20 total_ms=444.929 per_iter_ms=22.2464 repeat_rel_l2=0.000e+00
+run 4: [student] iters=20 total_ms=441.361 per_iter_ms=22.0680 repeat_rel_l2=0.000e+00
+run 5: [student] iters=20 total_ms=442.476 per_iter_ms=22.1238 repeat_rel_l2=0.000e+00
+
+== bx32_by8_cx2 (256 threads/block, 64 columns/block)
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+RESULT PASS
+run 1: [student] iters=20 total_ms=342.175 per_iter_ms=17.1087 repeat_rel_l2=0.000e+00
+run 2: [student] iters=20 total_ms=335.504 per_iter_ms=16.7752 repeat_rel_l2=0.000e+00
+run 3: [student] iters=20 total_ms=340.051 per_iter_ms=17.0026 repeat_rel_l2=0.000e+00
+run 4: [student] iters=20 total_ms=340.509 per_iter_ms=17.0255 repeat_rel_l2=0.000e+00
+run 5: [student] iters=20 total_ms=340.733 per_iter_ms=17.0367 repeat_rel_l2=0.000e+00
+
+== bx32_by8_cx4 (256 threads/block, 128 columns/block)
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+RESULT PASS
+run 1: [student] iters=20 total_ms=298.581 per_iter_ms=14.9290 repeat_rel_l2=0.000e+00
+run 2: [student] iters=20 total_ms=291.340 per_iter_ms=14.5670 repeat_rel_l2=0.000e+00
+run 3: [student] iters=20 total_ms=289.400 per_iter_ms=14.4700 repeat_rel_l2=0.000e+00
+run 4: [student] iters=20 total_ms=295.609 per_iter_ms=14.7804 repeat_rel_l2=0.000e+00
+run 5: [student] iters=20 total_ms=291.911 per_iter_ms=14.5956 repeat_rel_l2=0.000e+00
+
+== bx32_by8_cx8 (256 threads/block, 256 columns/block)
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+RESULT PASS
+run 1: [student] iters=20 total_ms=273.009 per_iter_ms=13.6504 repeat_rel_l2=0.000e+00
+run 2: [student] iters=20 total_ms=269.912 per_iter_ms=13.4956 repeat_rel_l2=0.000e+00
+run 3: [student] iters=20 total_ms=267.433 per_iter_ms=13.3717 repeat_rel_l2=0.000e+00
+run 4: [student] iters=20 total_ms=272.853 per_iter_ms=13.6426 repeat_rel_l2=0.000e+00
+run 5: [student] iters=20 total_ms=267.285 per_iter_ms=13.3642 repeat_rel_l2=0.000e+00
+
+== bx32_by8_cx16 (256 threads/block, 512 columns/block)
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+RESULT PASS
+run 1: [student] iters=20 total_ms=262.590 per_iter_ms=13.1295 repeat_rel_l2=0.000e+00
+run 2: [student] iters=20 total_ms=262.475 per_iter_ms=13.1238 repeat_rel_l2=0.000e+00
+run 3: [student] iters=20 total_ms=259.979 per_iter_ms=12.9990 repeat_rel_l2=0.000e+00
+run 4: [student] iters=20 total_ms=254.097 per_iter_ms=12.7048 repeat_rel_l2=0.000e+00
+run 5: [student] iters=20 total_ms=262.212 per_iter_ms=13.1106 repeat_rel_l2=0.000e+00
+
+== bx32_by8_cx32 (256 threads/block, 1024 columns/block)
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+RESULT PASS
+run 1: [student] iters=20 total_ms=268.490 per_iter_ms=13.4245 repeat_rel_l2=0.000e+00
+run 2: [student] iters=20 total_ms=269.636 per_iter_ms=13.4818 repeat_rel_l2=0.000e+00
+run 3: [student] iters=20 total_ms=263.252 per_iter_ms=13.1626 repeat_rel_l2=0.000e+00
+run 4: [student] iters=20 total_ms=268.091 per_iter_ms=13.4046 repeat_rel_l2=0.000e+00
+run 5: [student] iters=20 total_ms=261.655 per_iter_ms=13.0827 repeat_rel_l2=0.000e+00
+
+== bx32_by16_cx1 (512 threads/block, 32 columns/block)
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+RESULT PASS
+run 1: [student] iters=20 total_ms=427.066 per_iter_ms=21.3533 repeat_rel_l2=0.000e+00
+run 2: [student] iters=20 total_ms=436.103 per_iter_ms=21.8051 repeat_rel_l2=0.000e+00
+run 3: [student] iters=20 total_ms=433.272 per_iter_ms=21.6636 repeat_rel_l2=0.000e+00
+run 4: [student] iters=20 total_ms=440.949 per_iter_ms=22.0474 repeat_rel_l2=0.000e+00
+run 5: [student] iters=20 total_ms=437.370 per_iter_ms=21.8685 repeat_rel_l2=0.000e+00
+
+== bx32_by16_cx2 (512 threads/block, 64 columns/block)
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+RESULT PASS
+run 1: [student] iters=20 total_ms=338.215 per_iter_ms=16.9108 repeat_rel_l2=0.000e+00
+run 2: [student] iters=20 total_ms=336.065 per_iter_ms=16.8033 repeat_rel_l2=0.000e+00
+run 3: [student] iters=20 total_ms=338.534 per_iter_ms=16.9267 repeat_rel_l2=0.000e+00
+run 4: [student] iters=20 total_ms=331.230 per_iter_ms=16.5615 repeat_rel_l2=0.000e+00
+run 5: [student] iters=20 total_ms=330.357 per_iter_ms=16.5179 repeat_rel_l2=0.000e+00
+
+== bx32_by16_cx4 (512 threads/block, 128 columns/block)
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+RESULT PASS
+run 1: [student] iters=20 total_ms=294.532 per_iter_ms=14.7266 repeat_rel_l2=0.000e+00
+run 2: [student] iters=20 total_ms=289.720 per_iter_ms=14.4860 repeat_rel_l2=0.000e+00
+run 3: [student] iters=20 total_ms=295.373 per_iter_ms=14.7687 repeat_rel_l2=0.000e+00
+run 4: [student] iters=20 total_ms=287.316 per_iter_ms=14.3658 repeat_rel_l2=0.000e+00
+run 5: [student] iters=20 total_ms=296.104 per_iter_ms=14.8052 repeat_rel_l2=0.000e+00
+
+== bx32_by16_cx8 (512 threads/block, 256 columns/block)
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+RESULT PASS
+run 1: [student] iters=20 total_ms=268.410 per_iter_ms=13.4205 repeat_rel_l2=0.000e+00
+run 2: [student] iters=20 total_ms=268.930 per_iter_ms=13.4465 repeat_rel_l2=0.000e+00
+run 3: [student] iters=20 total_ms=271.630 per_iter_ms=13.5815 repeat_rel_l2=0.000e+00
+run 4: [student] iters=20 total_ms=268.818 per_iter_ms=13.4409 repeat_rel_l2=0.000e+00
+run 5: [student] iters=20 total_ms=269.567 per_iter_ms=13.4784 repeat_rel_l2=0.000e+00
+
+== bx32_by16_cx16 (512 threads/block, 512 columns/block)
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+RESULT PASS
+run 1: [student] iters=20 total_ms=260.294 per_iter_ms=13.0147 repeat_rel_l2=0.000e+00
+run 2: [student] iters=20 total_ms=250.854 per_iter_ms=12.5427 repeat_rel_l2=0.000e+00
+run 3: [student] iters=20 total_ms=257.838 per_iter_ms=12.8919 repeat_rel_l2=0.000e+00
+run 4: [student] iters=20 total_ms=254.040 per_iter_ms=12.7020 repeat_rel_l2=0.000e+00
+run 5: [student] iters=20 total_ms=261.452 per_iter_ms=13.0726 repeat_rel_l2=0.000e+00
+
+== bx32_by16_cx32 (512 threads/block, 1024 columns/block)
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+RESULT PASS
+run 1: [student] iters=20 total_ms=340.393 per_iter_ms=17.0197 repeat_rel_l2=0.000e+00
+run 2: [student] iters=20 total_ms=339.828 per_iter_ms=16.9914 repeat_rel_l2=0.000e+00
+run 3: [student] iters=20 total_ms=339.682 per_iter_ms=16.9841 repeat_rel_l2=0.000e+00
+run 4: [student] iters=20 total_ms=339.401 per_iter_ms=16.9700 repeat_rel_l2=0.000e+00
+run 5: [student] iters=20 total_ms=340.827 per_iter_ms=17.0414 repeat_rel_l2=0.000e+00
+
+sweep status=0
