@@ -1,12 +1,9 @@
-// Your implementation starts as a copy of the provided baseline.
-// Edit this file and add .cu/.cuh files in src/ as needed.
-// setup: allocate device memory and upload inputs (untimed).
-//        Do not precompute contributions to the output.
-// compute: calculate the entire map on every call (timed, device work only).
-// fetch: copy the map back to the host (untimed).
-// teardown: free your allocations (untimed).
-// Use float32 arithmetic and the read-only coulomb_term helper.
-// See include/problem.h and README.md for the full requirements.
+// University of Florida
+// Author: Bohdan Purtell
+// Course: EEL4930, Intro to HPC / GPU Computing, Lab 3
+// Module: "00_starter_student.cu"
+// attempt 0: starter student.cu, same as the provided baseline
+// one thread per grid point, atoms read from global memory
 
 #include <cuda_runtime.h>
 #include "cuda_check.h"

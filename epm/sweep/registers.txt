@@ -1,0 +1,7 @@
+exit=0
+CX=1   Used 29 registers, used 1 barriers, 4096 bytes smem
+CX=2   Used 34 registers, used 1 barriers, 4096 bytes smem
+CX=4   Used 40 registers, used 1 barriers, 4096 bytes smem
+CX=8   Used 40 registers, used 1 barriers, 4096 bytes smem
+CX=16  Used 48 registers, used 1 barriers, 4096 bytes smem
+CX=32  Used 80 registers, used 1 barriers, 4096 bytes smem

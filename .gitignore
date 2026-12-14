@@ -9,3 +9,6 @@ __MACOSX/
 # crash dumps, scratch backups
 core.*
 *.bak
+
+# sweep binaries
+epm/sweep/bin/

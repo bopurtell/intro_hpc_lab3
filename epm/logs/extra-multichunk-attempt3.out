@@ -1,0 +1,27 @@
+logs/epm-interactive-20261214_082141.out
+VERIFY student_vs_ref rel_l2=3.107e-08 tolerance=1.0e-04 PASS
+VERIFY student_vs_ref rel_l2=9.469e-08 tolerance=1.0e-04 PASS
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+VERIFY student_vs_ref rel_l2=8.763e-07 tolerance=1.0e-04 PASS
+VERIFY student_vs_ref rel_l2=1.529e-07 tolerance=1.0e-04 PASS
+VERIFY student_vs_ref rel_l2=2.042e-07 tolerance=1.0e-04 PASS
+VERIFY student_vs_ref rel_l2=1.043e-07 tolerance=1.0e-04 PASS
+$ compute-sanitizer --tool memcheck --error-exitcode 1 ./epm 100 75 37 1
+VERIFY student_vs_ref rel_l2=9.469e-08 tolerance=1.0e-04 PASS
+========= ERROR SUMMARY: 0 errors
+$ compute-sanitizer --tool memcheck --error-exitcode 1 ./epm 257 129 1003 2
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+========= ERROR SUMMARY: 0 errors
+VERIFY student_vs_ref rel_l2=9.116e-07 tolerance=1.0e-04 PASS
+baseline runs: 44.5670 44.8263 44.5142 44.8139 44.7213
+student  runs: 15.3614 15.3706 15.4625 15.3745 15.5188
+MEDIAN baseline_ms=44.7213 student_ms=15.3745
+MEDIAN SPEEDUP baseline/student = 2.91x
+overall status=0
+== extra multi-chunk checks
+VERIFY student_vs_ref rel_l2=1.695e-06 tolerance=1.0e-04 PASS
+RESULT PASS
+VERIFY student_vs_ref rel_l2=1.897e-06 tolerance=1.0e-04 PASS
+RESULT PASS
+VERIFY student_vs_ref rel_l2=1.695e-06 tolerance=1.0e-04 PASS
+========= ERROR SUMMARY: 0 errors

@@ -1,0 +1,195 @@
+== Environment ==
+Mon Dec 14 08:27:50 AM EST 2026
+c1105a-s6.ufhpc
+name, driver_version, compute_cap, memory.total [MiB], clocks.max.sm [MHz]
+NVIDIA L4, 580.178.04, 8.9, 23034 MiB, 2040 MHz
+Cuda compilation tools, release 13.2, V13.2.78
+Build cuda_13.2.r13.2/compiler.37668154_0
+gcc (GCC) 14.2.0
+mode=all iters=20 repeats=5 job=55661803
+
+== Build ==
+rm -f epm
+nvcc -O3 -std=c++17 -arch=sm_89 -lineinfo -Iinclude -Xcompiler -fopenmp -lgomp -o epm src/baseline.cu src/main.cu src/student.cu src/gen.cpp src/ref_cpu.cpp src/verify.cpp
+
+== Correctness (CPU reference) ==
+$ ./epm 1 1 1 0
+[epm] H=1 W=1 atoms=1 seed=0 h=0.1 z0=0 iters=1
+[reference] done
+[baseline] iters=1 total_ms=0.006 per_iter_ms=0.0063 repeat_rel_l2=0.000e+00
+VERIFY baseline repeat_and_timing PASS
+VERIFY baseline_vs_ref rel_l2=3.107e-08 tolerance=1.0e-04 PASS
+[student] iters=1 total_ms=0.005 per_iter_ms=0.0046 repeat_rel_l2=0.000e+00
+VERIFY student repeat_and_timing PASS
+VERIFY student_vs_ref rel_l2=3.107e-08 tolerance=1.0e-04 PASS
+SPEEDUP baseline/student = 1.36x (per-iteration, baseline 0.0063 ms, student 0.0046 ms)
+RESULT PASS
+
+$ ./epm 100 75 37 1
+[epm] H=100 W=75 atoms=37 seed=1 h=0.1 z0=0 iters=1
+[reference] done
+[baseline] iters=1 total_ms=0.008 per_iter_ms=0.0080 repeat_rel_l2=0.000e+00
+VERIFY baseline repeat_and_timing PASS
+VERIFY baseline_vs_ref rel_l2=9.430e-08 tolerance=1.0e-04 PASS
+[student] iters=1 total_ms=0.018 per_iter_ms=0.0184 repeat_rel_l2=0.000e+00
+VERIFY student repeat_and_timing PASS
+VERIFY student_vs_ref rel_l2=9.469e-08 tolerance=1.0e-04 PASS
+SPEEDUP baseline/student = 0.43x (per-iteration, baseline 0.0080 ms, student 0.0184 ms)
+RESULT PASS
+
+$ ./epm 257 129 1003 2
+[epm] H=257 W=129 atoms=1003 seed=2 h=0.1 z0=0 iters=1
+[reference] done
+[baseline] iters=1 total_ms=0.109 per_iter_ms=0.1089 repeat_rel_l2=0.000e+00
+VERIFY baseline repeat_and_timing PASS
+VERIFY baseline_vs_ref rel_l2=5.769e-07 tolerance=1.0e-04 PASS
+[student] iters=1 total_ms=0.393 per_iter_ms=0.3933 repeat_rel_l2=0.000e+00
+VERIFY student repeat_and_timing PASS
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+SPEEDUP baseline/student = 0.28x (per-iteration, baseline 0.1089 ms, student 0.3933 ms)
+RESULT PASS
+
+$ ./epm 33 17 4000 3
+[epm] H=33 W=17 atoms=4000 seed=3 h=0.1 z0=0 iters=1
+[reference] done
+[baseline] iters=1 total_ms=0.226 per_iter_ms=0.2265 repeat_rel_l2=0.000e+00
+VERIFY baseline repeat_and_timing PASS
+VERIFY baseline_vs_ref rel_l2=8.688e-07 tolerance=1.0e-04 PASS
+[student] iters=1 total_ms=1.555 per_iter_ms=1.5550 repeat_rel_l2=0.000e+00
+VERIFY student repeat_and_timing PASS
+VERIFY student_vs_ref rel_l2=8.763e-07 tolerance=1.0e-04 PASS
+SPEEDUP baseline/student = 0.15x (per-iteration, baseline 0.2265 ms, student 1.5550 ms)
+RESULT PASS
+
+$ ./epm 64 64 64 4
+[epm] H=64 W=64 atoms=64 seed=4 h=0.1 z0=0 iters=1
+[reference] done
+[baseline] iters=1 total_ms=0.009 per_iter_ms=0.0092 repeat_rel_l2=0.000e+00
+VERIFY baseline repeat_and_timing PASS
+VERIFY baseline_vs_ref rel_l2=1.521e-07 tolerance=1.0e-04 PASS
+[student] iters=1 total_ms=0.029 per_iter_ms=0.0291 repeat_rel_l2=0.000e+00
+VERIFY student repeat_and_timing PASS
+VERIFY student_vs_ref rel_l2=1.529e-07 tolerance=1.0e-04 PASS
+SPEEDUP baseline/student = 0.31x (per-iteration, baseline 0.0092 ms, student 0.0291 ms)
+RESULT PASS
+
+$ ./epm 1 65 17 5
+[epm] H=1 W=65 atoms=17 seed=5 h=0.1 z0=0 iters=1
+[reference] done
+[baseline] iters=1 total_ms=0.006 per_iter_ms=0.0063 repeat_rel_l2=0.000e+00
+VERIFY baseline repeat_and_timing PASS
+VERIFY baseline_vs_ref rel_l2=1.815e-07 tolerance=1.0e-04 PASS
+[student] iters=1 total_ms=0.011 per_iter_ms=0.0111 repeat_rel_l2=0.000e+00
+VERIFY student repeat_and_timing PASS
+VERIFY student_vs_ref rel_l2=2.042e-07 tolerance=1.0e-04 PASS
+SPEEDUP baseline/student = 0.57x (per-iteration, baseline 0.0063 ms, student 0.0111 ms)
+RESULT PASS
+
+$ ./epm 65 1 17 6
+[epm] H=65 W=1 atoms=17 seed=6 h=0.1 z0=0 iters=1
+[reference] done
+[baseline] iters=1 total_ms=0.006 per_iter_ms=0.0063 repeat_rel_l2=0.000e+00
+VERIFY baseline repeat_and_timing PASS
+VERIFY baseline_vs_ref rel_l2=9.810e-08 tolerance=1.0e-04 PASS
+[student] iters=1 total_ms=0.011 per_iter_ms=0.0109 repeat_rel_l2=0.000e+00
+VERIFY student repeat_and_timing PASS
+VERIFY student_vs_ref rel_l2=1.043e-07 tolerance=1.0e-04 PASS
+SPEEDUP baseline/student = 0.58x (per-iteration, baseline 0.0063 ms, student 0.0109 ms)
+RESULT PASS
+
+== Compute Sanitizer (memcheck) ==
+$ compute-sanitizer --tool memcheck --error-exitcode 1 ./epm 100 75 37 1
+========= COMPUTE-SANITIZER
+[epm] H=100 W=75 atoms=37 seed=1 h=0.1 z0=0 iters=1
+[reference] done
+[baseline] iters=1 total_ms=0.348 per_iter_ms=0.3475 repeat_rel_l2=0.000e+00
+VERIFY baseline repeat_and_timing PASS
+VERIFY baseline_vs_ref rel_l2=9.430e-08 tolerance=1.0e-04 PASS
+[student] iters=1 total_ms=0.077 per_iter_ms=0.0765 repeat_rel_l2=0.000e+00
+VERIFY student repeat_and_timing PASS
+VERIFY student_vs_ref rel_l2=9.469e-08 tolerance=1.0e-04 PASS
+SPEEDUP baseline/student = 4.54x (per-iteration, baseline 0.3475 ms, student 0.0765 ms)
+RESULT PASS
+========= ERROR SUMMARY: 0 errors
+
+$ compute-sanitizer --tool memcheck --error-exitcode 1 ./epm 257 129 1003 2
+========= COMPUTE-SANITIZER
+[epm] H=257 W=129 atoms=1003 seed=2 h=0.1 z0=0 iters=1
+[reference] done
+[baseline] iters=1 total_ms=30.510 per_iter_ms=30.5095 repeat_rel_l2=0.000e+00
+VERIFY baseline repeat_and_timing PASS
+VERIFY baseline_vs_ref rel_l2=5.769e-07 tolerance=1.0e-04 PASS
+[student] iters=1 total_ms=0.980 per_iter_ms=0.9796 repeat_rel_l2=0.000e+00
+VERIFY student repeat_and_timing PASS
+VERIFY student_vs_ref rel_l2=5.767e-07 tolerance=1.0e-04 PASS
+SPEEDUP baseline/student = 31.15x (per-iteration, baseline 30.5095 ms, student 0.9796 ms)
+RESULT PASS
+========= ERROR SUMMARY: 0 errors
+
+== Benchmark size vs CPU reference (1 iteration) ==
+$ ./epm 2045 2047 4000 7 --iters 1
+[epm] H=2045 W=2047 atoms=4000 seed=7 h=0.1 z0=0 iters=1
+[reference] done
+[baseline] iters=1 total_ms=43.611 per_iter_ms=43.6114 repeat_rel_l2=0.000e+00
+VERIFY baseline repeat_and_timing PASS
+VERIFY baseline_vs_ref rel_l2=9.117e-07 tolerance=1.0e-04 PASS
+[student] iters=1 total_ms=11.519 per_iter_ms=11.5189 repeat_rel_l2=0.000e+00
+VERIFY student repeat_and_timing PASS
+VERIFY student_vs_ref rel_l2=9.116e-07 tolerance=1.0e-04 PASS
+SPEEDUP baseline/student = 3.79x (per-iteration, baseline 43.6114 ms, student 11.5189 ms)
+RESULT PASS
+
+== Timing: 2045 2047 4000 7, --iters 20, 5 repeats (--skip-ref; student checked vs baseline) ==
+--- run 1
+[epm] H=2045 W=2047 atoms=4000 seed=7 h=0.1 z0=0 iters=20
+[baseline] iters=20 total_ms=893.834 per_iter_ms=44.6917 repeat_rel_l2=0.000e+00
+VERIFY baseline repeat_and_timing PASS
+[student] iters=20 total_ms=270.044 per_iter_ms=13.5022 repeat_rel_l2=0.000e+00
+VERIFY student repeat_and_timing PASS
+VERIFY student_vs_baseline rel_l2=1.364e-07 (reference skipped) PASS
+SPEEDUP baseline/student = 3.31x (per-iteration, baseline 44.6917 ms, student 13.5022 ms)
+RESULT PASS
+--- run 2
+[epm] H=2045 W=2047 atoms=4000 seed=7 h=0.1 z0=0 iters=20
+[baseline] iters=20 total_ms=902.650 per_iter_ms=45.1325 repeat_rel_l2=0.000e+00
+VERIFY baseline repeat_and_timing PASS
+[student] iters=20 total_ms=269.682 per_iter_ms=13.4841 repeat_rel_l2=0.000e+00
+VERIFY student repeat_and_timing PASS
+VERIFY student_vs_baseline rel_l2=1.364e-07 (reference skipped) PASS
+SPEEDUP baseline/student = 3.35x (per-iteration, baseline 45.1325 ms, student 13.4841 ms)
+RESULT PASS
+--- run 3
+[epm] H=2045 W=2047 atoms=4000 seed=7 h=0.1 z0=0 iters=20
+[baseline] iters=20 total_ms=892.601 per_iter_ms=44.6301 repeat_rel_l2=0.000e+00
+VERIFY baseline repeat_and_timing PASS
+[student] iters=20 total_ms=271.295 per_iter_ms=13.5648 repeat_rel_l2=0.000e+00
+VERIFY student repeat_and_timing PASS
+VERIFY student_vs_baseline rel_l2=1.364e-07 (reference skipped) PASS
+SPEEDUP baseline/student = 3.29x (per-iteration, baseline 44.6301 ms, student 13.5648 ms)
+RESULT PASS
+--- run 4
+[epm] H=2045 W=2047 atoms=4000 seed=7 h=0.1 z0=0 iters=20
+[baseline] iters=20 total_ms=898.363 per_iter_ms=44.9182 repeat_rel_l2=0.000e+00
+VERIFY baseline repeat_and_timing PASS
+[student] iters=20 total_ms=270.888 per_iter_ms=13.5444 repeat_rel_l2=0.000e+00
+VERIFY student repeat_and_timing PASS
+VERIFY student_vs_baseline rel_l2=1.364e-07 (reference skipped) PASS
+SPEEDUP baseline/student = 3.32x (per-iteration, baseline 44.9182 ms, student 13.5444 ms)
+RESULT PASS
+--- run 5
+[epm] H=2045 W=2047 atoms=4000 seed=7 h=0.1 z0=0 iters=20
+[baseline] iters=20 total_ms=903.120 per_iter_ms=45.1560 repeat_rel_l2=0.000e+00
+VERIFY baseline repeat_and_timing PASS
+[student] iters=20 total_ms=269.064 per_iter_ms=13.4532 repeat_rel_l2=0.000e+00
+VERIFY student repeat_and_timing PASS
+VERIFY student_vs_baseline rel_l2=1.364e-07 (reference skipped) PASS
+SPEEDUP baseline/student = 3.36x (per-iteration, baseline 45.1560 ms, student 13.4532 ms)
+RESULT PASS
+
+== Timing summary (per_iter_ms, iters=20) ==
+baseline runs: 44.6917 45.1325 44.6301 44.9182 45.1560
+student  runs: 13.5022 13.4841 13.5648 13.5444 13.4532
+MEDIAN baseline_ms=44.9182 student_ms=13.5022
+MEDIAN SPEEDUP baseline/student = 3.33x
+
+overall status=0

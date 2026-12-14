@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<rect width="760" height="460" fill="#ffffff"/>
+<title id="t">EPM sweep: median time per compute() vs points per thread</title>
+<desc id="d">NVIDIA L4, benchmark 2045x2047 grid, 4000 atoms, iters=20, median of 5 runs. Best: 16x16 block, CX=16, 12.70 ms.</desc>
+<text x="70" y="24" font-size="16" font-weight="bold" fill="#191919">Time per map vs points per thread (CX), by block shape</text>
+<text x="70" y="42" font-size="12" fill="#666666">NVIDIA L4 · 2045×2047 grid, 4000 atoms · median of 5 runs, --iters 20 · lower is better</text>
+<line x1="70" x2="610" y1="398.0" y2="398.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="402.0" font-size="11" fill="#666666" text-anchor="end">10</text>
+<line x1="70" x2="610" y1="349.1" y2="349.1" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="353.1" font-size="11" fill="#666666" text-anchor="end">12</text>
+<line x1="70" x2="610" y1="300.3" y2="300.3" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="304.3" font-size="11" fill="#666666" text-anchor="end">14</text>
+<line x1="70" x2="610" y1="251.4" y2="251.4" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="255.4" font-size="11" fill="#666666" text-anchor="end">16</text>
+<line x1="70" x2="610" y1="202.6" y2="202.6" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="206.6" font-size="11" fill="#666666" text-anchor="end">18</text>
+<line x1="70" x2="610" y1="153.7" y2="153.7" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="157.7" font-size="11" fill="#666666" text-anchor="end">20</text>
+<line x1="70" x2="610" y1="104.9" y2="104.9" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="108.9" font-size="11" fill="#666666" text-anchor="end">22</text>
+<line x1="70" x2="610" y1="56.0" y2="56.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="60.0" font-size="11" fill="#666666" text-anchor="end">24</text>
+<text x="70.0" y="416" font-size="11" fill="#666666" text-anchor="middle">1</text>
+<text x="178.0" y="416" font-size="11" fill="#666666" text-anchor="middle">2</text>
+<text x="286.0" y="416" font-size="11" fill="#666666" text-anchor="middle">4</text>
+<text x="394.0" y="416" font-size="11" fill="#666666" text-anchor="middle">8</text>
+<text x="502.0" y="416" font-size="11" fill="#666666" text-anchor="middle">16</text>
+<text x="610.0" y="416" font-size="11" fill="#666666" text-anchor="middle">32</text>
+<text x="340.0" y="442" font-size="12" fill="#191919" text-anchor="middle">Points per thread, CX (log₂ scale)</text>
+<text transform="translate(20,227.0) rotate(-90)" font-size="12" fill="#191919" text-anchor="middle">Median per_iter_ms</text>
+<polyline points="70.0,97.8 178.0,226.0 286.0,278.9 394.0,314.1 502.0,324.6 610.0,319.4" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<g><circle cx="70.0" cy="97.8" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/><title>16x8, CX=1: median 22.289 ms (runs 22.42, 22.11, 22.38, 22.27, 22.29)</title></g>
+<g><circle cx="178.0" cy="226.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/><title>16x8, CX=2: median 17.040 ms (runs 17.07, 16.57, 17.14, 16.89, 17.04)</title></g>
+<g><circle cx="286.0" cy="278.9" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/><title>16x8, CX=4: median 14.875 ms (runs 14.82, 14.86, 14.87, 14.91, 14.90)</title></g>
+<g><circle cx="394.0" cy="314.1" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/><title>16x8, CX=8: median 13.434 ms (runs 13.43, 13.38, 13.49, 13.68, 13.15)</title></g>
+<g><circle cx="502.0" cy="324.6" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/><title>16x8, CX=16: median 13.005 ms (runs 13.00, 13.05, 12.99, 13.08, 12.71)</title></g>
+<g><circle cx="610.0" cy="319.4" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/><title>16x8, CX=32: median 13.218 ms (runs 13.22, 13.22, 13.10, 13.09, 13.36)</title></g>
+<polyline points="70.0,102.0 178.0,230.4 286.0,285.5 394.0,311.5 502.0,332.1 610.0,319.3" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round"/>
+<g><rect x="65.5" y="97.5" width="9.0" height="9.0" rx="1" fill="#f47230" stroke="#ffffff" stroke-width="2"/><title>16x16, CX=1: median 22.115 ms (runs 22.29, 21.89, 22.11, 21.95, 22.31)</title></g>
+<g><rect x="173.5" y="225.9" width="9.0" height="9.0" rx="1" fill="#f47230" stroke="#ffffff" stroke-width="2"/><title>16x16, CX=2: median 16.862 ms (runs 16.96, 16.86, 16.68, 16.87, 16.86)</title></g>
+<g><rect x="281.5" y="281.0" width="9.0" height="9.0" rx="1" fill="#f47230" stroke="#ffffff" stroke-width="2"/><title>16x16, CX=4: median 14.606 ms (runs 14.61, 14.72, 14.37, 14.61, 14.38)</title></g>
+<g><rect x="389.5" y="307.0" width="9.0" height="9.0" rx="1" fill="#f47230" stroke="#ffffff" stroke-width="2"/><title>16x16, CX=8: median 13.539 ms (runs 13.60, 13.54, 13.59, 13.17, 13.44)</title></g>
+<g><rect x="497.5" y="327.6" width="9.0" height="9.0" rx="1" fill="#f47230" stroke="#ffffff" stroke-width="2"/><title>16x16, CX=16: median 12.698 ms (runs 12.81, 12.63, 12.64, 12.70, 12.80)</title></g>
+<g><rect x="605.5" y="314.8" width="9.0" height="9.0" rx="1" fill="#f47230" stroke="#ffffff" stroke-width="2"/><title>16x16, CX=32: median 13.220 ms (runs 13.23, 12.91, 12.98, 13.29, 13.22)</title></g>
+<polyline points="70.0,101.6 178.0,227.8 286.0,280.9 394.0,310.8 502.0,323.3 610.0,320.5" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round"/>
+<g><path d="M70.0,95.6 L76.1,101.6 L70.0,107.7 L63.9,101.6 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/><title>32x8, CX=1: median 22.132 ms (runs 22.32, 21.77, 22.13, 21.91, 22.29)</title></g>
+<g><path d="M178.0,221.7 L184.1,227.8 L178.0,233.9 L171.9,227.8 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/><title>32x8, CX=2: median 16.968 ms (runs 17.15, 16.73, 16.96, 16.97, 17.00)</title></g>
+<g><path d="M286.0,274.8 L292.1,280.9 L286.0,287.0 L279.9,280.9 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/><title>32x8, CX=4: median 14.794 ms (runs 14.88, 14.87, 14.41, 14.79, 14.56)</title></g>
+<g><path d="M394.0,304.8 L400.1,310.8 L394.0,316.9 L387.9,310.8 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/><title>32x8, CX=8: median 13.568 ms (runs 13.57, 13.81, 13.48, 13.49, 13.61)</title></g>
+<g><path d="M502.0,317.2 L508.1,323.3 L502.0,329.4 L495.9,323.3 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/><title>32x8, CX=16: median 13.059 ms (runs 13.16, 12.94, 12.97, 13.08, 13.06)</title></g>
+<g><path d="M610.0,314.4 L616.1,320.5 L610.0,326.6 L603.9,320.5 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/><title>32x8, CX=32: median 13.172 ms (runs 13.40, 13.15, 13.17, 13.32, 13.13)</title></g>
+<polyline points="70.0,110.7 178.0,236.0 286.0,282.2 394.0,314.2 502.0,326.2 610.0,226.6" fill="none" stroke="#f2a600" stroke-width="2" stroke-linejoin="round"/>
+<g><path d="M70.0,104.8 L75.8,115.4 L64.2,115.4 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/><title>32x16, CX=1: median 21.762 ms (runs 21.99, 21.77, 21.46, 21.76, 21.34)</title></g>
+<g><path d="M178.0,230.1 L183.8,240.6 L172.2,240.6 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/><title>32x16, CX=2: median 16.633 ms (runs 16.43, 16.91, 16.63, 16.78, 16.55)</title></g>
+<g><path d="M286.0,276.3 L291.9,286.9 L280.1,286.9 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/><title>32x16, CX=4: median 14.742 ms (runs 14.79, 14.40, 14.74, 14.53, 14.81)</title></g>
+<g><path d="M394.0,308.4 L399.9,318.9 L388.1,318.9 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/><title>32x16, CX=8: median 13.429 ms (runs 13.43, 13.45, 13.12, 13.44, 13.22)</title></g>
+<g><path d="M502.0,320.3 L507.9,330.8 L496.1,330.8 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/><title>32x16, CX=16: median 12.941 ms (runs 13.06, 12.57, 12.94, 12.95, 12.77)</title></g>
+<g><path d="M610.0,220.7 L615.9,231.3 L604.1,231.3 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/><title>32x16, CX=32: median 17.017 ms (runs 16.99, 16.98, 17.02, 17.02, 17.02)</title></g>
+<text x="502.0" y="356.1" font-size="11" fill="#191919" text-anchor="middle">best 16×16, CX=16: 12.70 ms</text>
+<text x="600.0" y="216.6" font-size="11" fill="#191919" text-anchor="end">32×16: 80 regs/thread → 1 block/SM</text>
+<text x="634" y="64" font-size="12" font-weight="bold" fill="#191919">Block (BX×BY)</text>
+<line x1="634" x2="658" y1="82" y2="82" stroke="#257de0" stroke-width="2"/>
+<circle cx="646.0" cy="82.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="666" y="86" font-size="12" fill="#191919">16×8 (128 thr)</text>
+<line x1="634" x2="658" y1="104" y2="104" stroke="#f47230" stroke-width="2"/>
+<rect x="641.5" y="99.5" width="9.0" height="9.0" rx="1" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="666" y="108" font-size="12" fill="#191919">16×16 (256 thr)</text>
+<line x1="634" x2="658" y1="126" y2="126" stroke="#00b894" stroke-width="2"/>
+<path d="M646.0,119.9 L652.1,126.0 L646.0,132.1 L639.9,126.0 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<text x="666" y="130" font-size="12" fill="#191919">32×8 (256 thr)</text>
+<line x1="634" x2="658" y1="148" y2="148" stroke="#f2a600" stroke-width="2"/>
+<path d="M646.0,142.2 L651.9,152.7 L640.1,152.7 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<text x="666" y="152" font-size="12" fill="#191919">32×16 (512 thr)</text>
+</svg>
