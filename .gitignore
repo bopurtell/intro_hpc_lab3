@@ -1,0 +1,11 @@
+# build outputs
+epm/epm
+*.o
+
+# macOS junk
+__MACOSX/
+.DS_Store
+
+# crash dumps, scratch backups
+core.*
+*.bak
