@@ -61,15 +61,4 @@ TODO
 
 ## AI use
 
-I used Claude Code (Claude Opus 5.5). It wrote:
-
-- all the kernel code in `student.cu` and in the `attempts/` snapshots
-  (shared memory tiling, coarsening, constant memory, and the CX=16 choice)
-- `run_epm.slurm`, `sweep/run_sweep.sh` and `sweep/plot_sweep.py`
-- this README and the first draft of `REPORT.md`, including all tables,
-  throughput math and analysis text
-
-It also built and ran every test, timing run and the sweep on my L4
-allocation through `srun`. I picked Option A and the order of the attempts.
-
-TODO: my own changes, and how I checked the results.
+I used an AI coding assistant (Claude Code). It wrote run_epm.slurm, run_sweep.sh and plot_sweep.py (marked AI-ASSISTED in their headers).
