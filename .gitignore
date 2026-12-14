@@ -12,3 +12,6 @@ core.*
 
 # sweep binaries
 epm/sweep/bin/
+
+# timestamped direct-run logs (only the cited TAG= logs are kept)
+epm/logs/epm-2*.out

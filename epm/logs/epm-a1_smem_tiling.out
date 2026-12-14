@@ -154,3 +154,68 @@ RESULT PASS
 
 == Benchmark size vs CPU reference (1 iteration) ==
 $ ./epm 2045 2047 4000 7 --iters 1
+[epm] H=2045 W=2047 atoms=4000 seed=7 h=0.1 z0=0 iters=1
+[reference] done
+[baseline] iters=1 total_ms=42.598 per_iter_ms=42.5979 repeat_rel_l2=0.000e+00
+VERIFY baseline repeat_and_timing PASS
+VERIFY baseline_vs_ref rel_l2=9.117e-07 tolerance=1.0e-04 PASS
+[student] iters=1 total_ms=19.072 per_iter_ms=19.0717 repeat_rel_l2=0.000e+00
+VERIFY student repeat_and_timing PASS
+VERIFY student_vs_ref rel_l2=9.117e-07 tolerance=1.0e-04 PASS
+SPEEDUP baseline/student = 2.23x (per-iteration, baseline 42.5979 ms, student 19.0717 ms)
+RESULT PASS
+
+== Timing: 2045 2047 4000 7, --iters 20, 5 repeats (--skip-ref; student checked vs baseline) ==
+--- run 1
+[epm] H=2045 W=2047 atoms=4000 seed=7 h=0.1 z0=0 iters=20
+[baseline] iters=20 total_ms=899.636 per_iter_ms=44.9818 repeat_rel_l2=0.000e+00
+VERIFY baseline repeat_and_timing PASS
+[student] iters=20 total_ms=458.781 per_iter_ms=22.9391 repeat_rel_l2=0.000e+00
+VERIFY student repeat_and_timing PASS
+VERIFY student_vs_baseline rel_l2=0.000e+00 (reference skipped) PASS
+SPEEDUP baseline/student = 1.96x (per-iteration, baseline 44.9818 ms, student 22.9391 ms)
+RESULT PASS
+--- run 2
+[epm] H=2045 W=2047 atoms=4000 seed=7 h=0.1 z0=0 iters=20
+[baseline] iters=20 total_ms=897.963 per_iter_ms=44.8981 repeat_rel_l2=0.000e+00
+VERIFY baseline repeat_and_timing PASS
+[student] iters=20 total_ms=459.314 per_iter_ms=22.9657 repeat_rel_l2=0.000e+00
+VERIFY student repeat_and_timing PASS
+VERIFY student_vs_baseline rel_l2=0.000e+00 (reference skipped) PASS
+SPEEDUP baseline/student = 1.96x (per-iteration, baseline 44.8981 ms, student 22.9657 ms)
+RESULT PASS
+--- run 3
+[epm] H=2045 W=2047 atoms=4000 seed=7 h=0.1 z0=0 iters=20
+[baseline] iters=20 total_ms=899.182 per_iter_ms=44.9591 repeat_rel_l2=0.000e+00
+VERIFY baseline repeat_and_timing PASS
+[student] iters=20 total_ms=462.308 per_iter_ms=23.1154 repeat_rel_l2=0.000e+00
+VERIFY student repeat_and_timing PASS
+VERIFY student_vs_baseline rel_l2=0.000e+00 (reference skipped) PASS
+SPEEDUP baseline/student = 1.94x (per-iteration, baseline 44.9591 ms, student 23.1154 ms)
+RESULT PASS
+--- run 4
+[epm] H=2045 W=2047 atoms=4000 seed=7 h=0.1 z0=0 iters=20
+[baseline] iters=20 total_ms=904.867 per_iter_ms=45.2434 repeat_rel_l2=0.000e+00
+VERIFY baseline repeat_and_timing PASS
+[student] iters=20 total_ms=458.503 per_iter_ms=22.9251 repeat_rel_l2=0.000e+00
+VERIFY student repeat_and_timing PASS
+VERIFY student_vs_baseline rel_l2=0.000e+00 (reference skipped) PASS
+SPEEDUP baseline/student = 1.97x (per-iteration, baseline 45.2434 ms, student 22.9251 ms)
+RESULT PASS
+--- run 5
+[epm] H=2045 W=2047 atoms=4000 seed=7 h=0.1 z0=0 iters=20
+[baseline] iters=20 total_ms=904.815 per_iter_ms=45.2408 repeat_rel_l2=0.000e+00
+VERIFY baseline repeat_and_timing PASS
+[student] iters=20 total_ms=459.102 per_iter_ms=22.9551 repeat_rel_l2=0.000e+00
+VERIFY student repeat_and_timing PASS
+VERIFY student_vs_baseline rel_l2=0.000e+00 (reference skipped) PASS
+SPEEDUP baseline/student = 1.97x (per-iteration, baseline 45.2408 ms, student 22.9551 ms)
+RESULT PASS
+
+== Timing summary (per_iter_ms, iters=20) ==
+baseline runs: 44.9818 44.8981 44.9591 45.2434 45.2408
+student  runs: 22.9391 22.9657 23.1154 22.9251 22.9551
+MEDIAN baseline_ms=44.9818 student_ms=22.9551
+MEDIAN SPEEDUP baseline/student = 1.96x
+
+overall status=0
